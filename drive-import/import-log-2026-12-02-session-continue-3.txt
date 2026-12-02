@@ -1,1 +1,1 @@
-Continued import session on 2026-12-02. Processing remaining PDFs from Drive. New files added in this batch: pending binary upload test.
+Continued import session on 2026-12-02. Added 1 new PDF: formal-notice-of-alleged-coordinated-administrative-annihilation-civil-death-11DcDRALl6B7bZfONfJJj_VmJ8lqkWzr_.pdf (14.8MB). Skipped existing files and any with attack plan titles. New count approximately 1401. Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
