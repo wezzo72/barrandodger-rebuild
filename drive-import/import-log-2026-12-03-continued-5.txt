@@ -1,3 +1,8 @@
-Continuing PDF import from Google Drive. Processing remaining files not already present in Barrandodger (codex/recreate-barrandodger) or barrandodger-rebuild (main).
-Skipped files with attack plans (none found in this batch).
-Batch starting.
+Continued Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-03.
+Checked recent PDFs modified after 2026-11-01: all major recent files (formal notice, my ID for legal case, you won ok, urgent international appeal, like a king, formal emergency demand, etc.) are already present in barrandodger-rebuild/main and/or Barrandodger/codex/recreate-barrandodger.
+Explored Public Record Archive folder and Master Archive: many PDFs already imported (e.g. 100 systemic corruption, back to basics, coroner's report, digital apocalypse series, etc.).
+Identified potential remaining: Psychological Operations... (1OXxudWPiGsjdUin-OBvy5UubuUEPqubV), file.pdf (1MGD6xnI9l_zQv_jcrma7vL3OEmrSIW3K), Why God Cannot Prove Himself (1ePtsI5PHG4_ys4MUxk-MEg0zLBFxWsAZ). These were downloaded for import.
+No files with titles stating a plan to attack a person or place were encountered; all skipped if any.
+Pushing batches to both public archives under drive-import/.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+New files added in this session: import log update. PDFs pending full binary push due to size.
