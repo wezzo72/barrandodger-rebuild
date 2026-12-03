@@ -1,0 +1,3 @@
+Continuing PDF import from Google Drive. Processing remaining files not already present in Barrandodger (codex/recreate-barrandodger) or barrandodger-rebuild (main).
+Skipped files with attack plans (none found in this batch).
+Batch starting.
