@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In-Browser SHA-256 Verifier | The Witness Remains</title>
+<style>
+body{font-family:Arial,sans-serif;background:#101a2a;color:#f2ead9;margin:0;padding:40px 20px}
+.wrap{max-width:700px;margin:auto}h1{color:#c7a76a}button,input{font-size:16px;padding:10px;margin:8px 0}
+button{background:#c7a76a;color:#111a27;border:none;cursor:pointer}#output{background:#17253a;padding:16px;border-radius:4px;word-break:break-all;margin-top:20px}
+.note{font-size:0.9em;color:#aaa596}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>In-Browser SHA-256 Verifier</h1>
+<p class="note">Zero-trust client-side recomputation using the Web Crypto API. No file is uploaded to any server. Compute the hash of any local file and compare it against a published seal. A matching hash confirms byte-for-byte identity under standard cryptographic assumptions.</p>
+<input type="file" id="file" accept="*/*">
+<button onclick="computeHash()">Compute SHA-256</button>
+<div id="output">Select a file to compute its SHA-256 hash.</div>
+<p class="note">Residual risk of a collision or second-preimage under SHA-256 is negligible (≈ 2<sup>−128</sup> / 2<sup>−256</sup>). This tool addresses sealed bytes only.</p>
+<p><a href="index.html">← Return to homepage</a> · <a href="independent-examination-17-december-2026.html">View examination record</a></p>
+</div>
+<script>
+async function computeHash() {
+  const file = document.getElementById('file').files[0];
+  if (!file) { alert('Please select a file'); return; }
+  const output = document.getElementById('output');
+  output.textContent = 'Computing...';
+  const buffer = await file.arrayBuffer();
+  const hashBuffer = await crypto.subtle.digest('SHA-256', buffer);
+  const hashArray = Array.from(new Uint8Array(hashBuffer));
+  const hashHex = hashArray.map(b => b.toString(16).padStart(2, '0')).join('');
+  output.innerHTML = `<strong>File:</strong> ${file.name}<br><strong>Size:</strong> ${file.size} bytes<br><strong>SHA-256:</strong><br>${hashHex}`;
+}
+</script>
+</body>
+</html>

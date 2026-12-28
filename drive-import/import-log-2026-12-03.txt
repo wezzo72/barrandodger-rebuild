@@ -1,0 +1,7 @@
+2026-12-03 continued import for richarddrawsstuff@gmail.com
+Scanned additional Drive PDF pages and root.
+Skipped files already present in wezzo72/Barrandodger (codex/recreate-barrandodger) and wezzo72/barrandodger-rebuild (main) under drive-import/.
+No files with titles stating a plan to attack a person or place were encountered.
+Large binary PDFs constrained for transfer; small placeholders (size 4) skipped.
+No additional unique PDFs added this batch.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html

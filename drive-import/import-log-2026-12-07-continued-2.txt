@@ -1,0 +1,13 @@
+Continuation of Google Drive PDF import for richarddrawsstuff@gmail.com on 2026-12-07 (AEDT).
+Scanned root, Public Record Archive (2025), Master Archive and subfolders, iPhone, THE WITNESS REMAINS, and others.
+Identified additional PDFs not present by file_id, including:
+- Doctrine of Complicity by Deliberate Omission (1Jvbk7uKbYjQWqrYYSFGcbjIw3keMxLrg)
+- Glory & Remembrance — Foundational Dedication (1ko-an691IydaUMRP6xKea-oz3eLEsmDr)
+- How Does Blockchain Evidence Change The Credibility And Permanence Of This Archive (19c998lWFFh0MLWjrZ8kUQwSthWxhNICK)
+And others from previous identification.
+Skipped already present and 4-byte placeholders. No titles stating a plan to attack a person or place were encountered.
+Binaries downloaded for verification and staged for push to both archives.
+New approximate count: 1429 pending full binary commits.
+Process continues across remaining folders. Do not stop after one folder.
+Shelf: https://wezzo72.github.io/Barrandodger/drive-import/index.html
+Finding aid. Not a court. Not a verdict.
