@@ -1,1 +1,1 @@
-Updated test for PDF import mechanism - binary will be base64ed by server
+test content for PDF import process
